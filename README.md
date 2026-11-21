@@ -154,6 +154,11 @@ _A toy programming language - lexer, parser, interpreter from scratch. Compilers
 
 **🆕 latest** _(auto-updated every 6h)_:
 <!-- BLOG-POST-LIST:START -->
+- [The Dark Side of Concurrency](https://rahulbeniwal26119.medium.com/the-dark-side-of-concurrency-7cc76ac5286a?source=rss-710fb647e959------2)
+- [Why Gossip protocol is so much important for distributed systems ?](https://levelup.gitconnected.com/why-gossip-protocol-is-so-much-important-for-distributed-systems-12fb7781bd45?source=rss-710fb647e959------2)
+- [From SET to Disk: Redis Event Loop, AOF, and Snapshots From Source Code](https://rahulbeniwal26119.medium.com/from-set-to-disk-redis-event-loop-aof-and-snapshots-from-source-code-72c90ee08448?source=rss-710fb647e959------2)
+- [How I Built My Own Kindle: Code, Architecture, and System Design Lessons](https://levelup.gitconnected.com/how-i-built-my-own-kindle-code-architecture-and-system-design-lessons-18fb28a8c1b8?source=rss-710fb647e959------2)
+- [Why Your Python Encapsulation is Broken &lpar;And How Seniors Fix It&rpar;](https://rahulbeniwal26119.medium.com/why-your-python-encapsulation-is-broken-and-how-seniors-fix-it-7c1f28f4e00b?source=rss-710fb647e959------2)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more on Medium](https://medium.com/@rahulbeniwal26119)
